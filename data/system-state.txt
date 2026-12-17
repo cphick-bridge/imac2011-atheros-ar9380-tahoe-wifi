@@ -1,0 +1,102 @@
+ProductName:		macOS
+ProductVersion:		26.7.4
+BuildVersion:		25G429
+iMac12,2
+Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz
+--- kexts
+Executing: /usr/bin/kmutil showloaded
+No variant specified, falling back to release
+   83    1 0xffffff80042dc000 0xf7000    0xf7000    com.apple.iokit.IO80211ElCap (1110.26) B6A43EDC-47E9-3DB8-9887-812D1C77F38C <82 51 10 9 8 7 6 3 1>
+   84    0 0xffffff80043d3000 0x199000   0x199000   com.apple.driver.AirPort.Atheros40 (700.74.5) ABBC5EFD-7F18-30BE-A526-273DE99C1614 <83 51 19 9 7 6 3 1>
+--- ioreg (Wi-Fi controller)
++-o AirPort_AtherosNewma40  <class AirPort_AtherosNewma40, id 0x100000244, registered, matched, active, busy 0 (2 ms), retain 25>
+  | {
+  |   "IOClass" = "AirPort_AtherosNewma40"
+  |   "IOActiveMedium" = ""
+  |   "IO80211Family.BuildTag" = "AirPortFamily_kexts-1110.28"
+  |   "IOMatchedAtBoot" = Yes
+  |   "IOReportLegendPublic" = Yes
+  |   "IOPowerManagement" = {"CapabilityFlags"=61440,"MaxPowerState"=2,"CurrentPowerState"=2}
+  |   "IOProviderClass" = "IOPCIDevice"
+  |   "IOLinkStatus" = 1
+  |   "IOVendor" = "Apple"
+  |   "IOMinPacketSize" = 64
+  |   "IOPacketFilters" = {"IONetworkFilterGroup"=275,"IOEthernetDisabledWakeOnLANFilterGroup"=1,"IOEthernetWakeOnLANFilterGroup"=1}
+  |   "IOProbeScore" = 700
+  |   "APTAPD" = 1
+  |   "AVBControllerState" = 1
+  |   "IONameMatch" = ("pci168c,30","pci168c,2a","pci106b,0086","pci168c,1c","pci168c,23","pci168c,24")
+  |   "IOMediumDictionary" = {"00000080"={"Index"=0,"Type"=128,"Flags"=0,"Speed"=300000000}}
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AirPort.Atheros40"
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "CFBundleIdentifier" = "com.apple.driver.AirPort.Atheros40"
+  |   "IOMaxPacketSize" = 1518
+  |   "IONameMatched" = "pci168c,30"
+  |   "IOSelectedMedium" = "00000080"
+  |   "IO80211Family.BuildDate" = "Jun 23 2016 18:50:33"
+  |   "IOModel" = "Wireless Network Adapter (802.11 a/b/g/n)"
+  |   "IOLinkSpeed" = 0
+  |   "IO80211Family.BuildTagGit" = ""AirPortFamily_kexts-1110.28""
+  |   "IOFeatures" = 8
+  | }
+  | 
+  +-o CCLogPipe  <class CCLogPipe, id 0x1000002b1, registered, matched, active, busy 0 (0 ms), retain 10>
+  | | {
+  | |   "LogDataType" = 3
+  | |   "IOClass" = "CCLogPipe"
+  | |   "Filename" = "CCIOReporter"
+  | |   "LogType" = 0
+  | |   "Name" = "OneStats"
+  | |   "NumberOfFiles" = 2
+  | |   "LogIdentifier" = "CCIOReporters"
+  | |   "PipeSize" = 65536
+  | |   "MinLogSizeToNotify" = 26214
+  | |   "LogPolicy" = 0
+  | |   "Owner" = "com.apple.iokit.IO80211Family"
+  | |   "FileOptions" = 0
+  | |   "NotifyThreshold" = 1000
+  | |   "PipeType" = 0
+  | |   "FileSize" = 2097152
+  | | }
+  | | 
+  | +-o CCIOReporterLogStream  <class CCIOReporterLogStream, id 0x1000002b4, registered, matched, active, busy 0 (0 ms), retain 7>
+  |     {
+  |       "CCIOReportRkey" = {"CCIOReportStream"=({"CCIOReportInterestSubscriptionIDx"=0,"CCIOReportInterests"=({"IOReportGroupName"="Interface en1","DriverID"=4294967876,"IOReportChannels"=((8027194062533260403,4296278017,"                   Rx Packets"),(8027196261556515955,4296278017,"                   Tx Packets"),(8027196261556503141,4296278017,"                BE Tx Packets"),(8027196261556503147,4296278017,"                BK Tx Packets"),(8027196261556508265,4296278017,"                VI Tx Packets"),(8027196261556508271,4296278017,"                VO Tx Packets")),"IOReportSubGroupName"="Data Packets"})},{"CCIOReportInterestSubscriptionIDx"=1,"CCIOReportInterests"=({"IOReportGroupName"="Interface en1","DriverID"=4294967876,"IOReportChannels"=((8027194062299296883,4296278017,"                   Rx Bytes"),(8027196261322552435,4296278017,"                   Tx Bytes"),(8027196261322544751,4296278017,"                BE Tx Bytes"),(8027196261322544745,4296278017,"                BK Tx Bytes"),(8027196261322539621,4296278017,"                VI Tx Bytes"),(8027196261322539627,4296278017,"                VO Tx Bytes")),"IOReportSubGroupName"="Data Bytes"})},{"CCIOReportInterestSubscriptionIDx"=2,"CCIOReportInterests"=({"IOReportGroupName"="Interface en1","DriverID"=4294967876,"IOReportChannels"=((8027187367281453907,40803237890,"             Expected Peak Latency")),"IOReportSubGroupName"="Link Latency State"})},{"CCIOReportInterestSubscriptionIDx"=3,"CCIOReportInterests"=({"IOReportGroupName"="Interface en1","DriverID"=4294967876,"IOReportChannels"=((8027190729991147619,6443499521,"            Interface Open Percent")),"IOReportSubGroupName"="Link Open"})},{"CCIOReportInterestSubscriptionIDx"=4,"CCIOReportInterests"=({"IOReportGroupName"="Interface en1","DriverID"=4294967876,"IOReportChannels"=((8027193964352569344,4296278017,"                   Link Rate"),(8027196235819611237,4296278017,"         Effective Link Rate"),(8027193964351023470,4296278017,"          Data Transfer Rate"),(8027193964351021432,4296278017,"Effective Data Transfer Rate")),"IOReportSubGroupName"="Link Rate"})})}
+  |       "Id" = 1
+  |       "IOClass" = "CCLogStream"
+  |       "CoreCaptureLevel" = 5
+  |       "CoreCaptureFlag" = 0
+  |       "ConsoleLevel" = 18446744073709551615
+  |       "LogIdentifier" = "CCIOReporters"
+  |       "Name" = "IO80211 IOReporter Stream"
+--- ifconfig en1
+en1: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=400<CHANNEL_IO>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (<unknown type>)
+	status: inactive
+--- OCLP patch marker
+    Legacy Wireless = Dict {
+                WiFiAgent.app = 11.7.10
+                airportd = 11.7.10-Sandbox
+    Time Patched = December 17, 2026 @ 00:27:20
+    OpenCore Legacy Patcher = v3.0.0
+    Legacy Wireless Extended = Dict {
+                CoreWLAN.framework = 12.7.2-25
+                IO80211.framework = 12.7.2-25
+                WiFiPeerToPeer.framework = 12.7.2-25
+                CoreWiFi.framework = 12.7.2-25
+                wps = 12.7.2
+                wifip2pd = 12.7.2
+--- csr / boot-args
+System Integrity Protection status: unknown (Custom Configuration).
+
+Configuration:
+	Apple Internal: disabled
+	Kext Signing: disabled
+	Filesystem Protections: disabled
+	Debugging Restrictions: enabled
+	DTrace Restrictions: enabled
+	NVRAM Protections: enabled
+csr-active-config	%03%08%00%00
+boot-args	keepsyms=1 debug=0x100 -lilubetaall -btlfxallowanyaddr ipc_control_port_options=0 -nokcmismatchpanic

@@ -1,0 +1,62 @@
+iface: en1 power: true country: empty ssid: nil
+networks found: 0
+2026-12-17 12:26:08.396 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] RECV STOP MONITORING EVENT [INTERFACE ADDED] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1)
+2026-12-17 12:26:08.396 Df airportd[206:2db12] [com.apple.WiFiManager:] [corewifi] RECV REQ [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info={
+2026-12-17 12:26:08.396 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.396 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.396 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.397 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.397 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.397 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.397 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] SENT RESP [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 err=0)
+2026-12-17 12:26:08.398 Df airportd[206:2f165] [com.apple.WiFiManager:] [corewifi] RECV START MONITORING EVENT [INTERFACE ADDED] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1)
+2026-12-17 12:26:08.398 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] RECV REQ [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info={
+2026-12-17 12:26:08.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.400 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.400 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.400 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.400 Df airportd[206:2f165] [com.apple.WiFiManager:] [corewifi] SENT RESP [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 err=0)
+2026-12-17 12:26:08.402 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] RECV REQ [GET INTF NAME] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info=(null))
+2026-12-17 12:26:08.402 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.402 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.402 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.403 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.404 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.404 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:08.404 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:08.404 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] SENT RESP [GET INTF NAME] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 err=6)
+2026-12-17 12:26:10.232 Df scan[26168:2f35d] [com.apple.xpc:connection] [0x7f9049a04f40] activating connection: mach=true listener=false peer=false name=com.apple.airportd
+2026-12-17 12:26:10.236 Df airportd[206:2db11] [com.apple.xpc:connection] [0x7fd7f1f32190] activating connection: mach=false listener=false peer=true name=com.apple.airportd.peer[26168].0x7fd7f1f32190
+2026-12-17 12:26:10.395 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] RECV STOP MONITORING EVENT [INTERFACE ADDED] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1)
+2026-12-17 12:26:10.395 Df airportd[206:2db11] [com.apple.WiFiManager:] [corewifi] RECV REQ [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info={
+2026-12-17 12:26:10.396 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.396 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.396 Df airportd[206:2db10] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.397 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.397 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.397 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.397 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] SENT RESP [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 err=0)
+2026-12-17 12:26:10.398 Df airportd[206:2db10] [com.apple.WiFiManager:] [corewifi] RECV START MONITORING EVENT [INTERFACE ADDED] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1)
+2026-12-17 12:26:10.398 Df airportd[206:2db12] [com.apple.WiFiManager:] [corewifi] RECV REQ [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info={
+2026-12-17 12:26:10.398 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.399 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.399 Df airportd[206:2f165] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.399 Df airportd[206:2db11] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.400 Df airportd[206:2db11] [com.apple.WiFiManager:] [corewifi] SENT RESP [INTERFACE ADDED EVENT] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 err=0)
+2026-12-17 12:26:10.402 Df airportd[206:2db12] [com.apple.WiFiManager:] [corewifi] RECV REQ [GET INTF NAME] (pid=515 proc=ControlCenter service=com.apple.private.corewifi-xpc intf=(null) uuid=4BDF1 info=(null))
+2026-12-17 12:26:10.403 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.403 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.403 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.404 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.404 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
+2026-12-17 12:26:10.404 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   421: getifaddrs nInterfaces[ 31], count[  2]
+2026-12-17 12:26:10.404 Df airportd[206:2db12] (CoreWiFiOld.dylib) _getIfListCopy/   410: Added 'IFM_IEEE80211' supported interface '<private>'
